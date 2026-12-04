@@ -33,3 +33,17 @@ I'm interested in software development, artificial intelligence, and data analyt
 
 ---
 *Learning, building, and improving every day.*
+
+## 💻 Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-Learning-blue?logo=python)
+![HTML](https://img.shields.io/badge/HTML-Learning-orange?logo=html5)
+![CSS](https://img.shields.io/badge/CSS-Learning-blue?logo=css3)
+![SQL](https://img.shields.io/badge/SQL-Learning-lightgrey?logo=mysql)
+![Git](https://img.shields.io/badge/Git-Learning-orange?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Using-black?logo=github)
+
+## 📌 Featured Projects
+
+Projects coming soon! Currently learning and building.
+
